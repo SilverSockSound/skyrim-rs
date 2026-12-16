@@ -7867,7 +7867,7 @@ id 14254 14146
 id 14255 14147
 id 14256 14148
 id-unverified 14257
-id 14258 14150
+id-offset 14258 197fe0
 id-unverified 14259
 id-unverified 14260
 id 14261 14153
@@ -8158,7 +8158,7 @@ id 14617 14461
 id 14618 14462
 id-unverified 14619
 id 14620 14464
-id 14621 14465
+id-offset 14621 1a4320
 id 14622 14466
 id 14623 14467
 id 14624 14468
@@ -12445,7 +12445,7 @@ id 20136 19531
 id-unverified 20137
 id 20138 19741
 id 20139 19744
-id 20140 19745
+id-offset 20140 2b5f80
 id 20143 19749
 id-unverified 20144
 id 20145 19751
@@ -24620,7 +24620,7 @@ id 36265 35374
 id 36266 35375
 id 36267 35376
 id 36270 35382
-id 36271 35383
+id-offset 36271 5acbd0
 id 36272 35384
 id 36273 35385
 id 36274 35386
@@ -28342,7 +28342,7 @@ id 40846 39744
 id-unverified 40847
 id-unverified 40848
 id-unverified 40849
-id 40850 39747
+id-offset 40850 6e0e50
 id-unverified 40851
 id-unverified 40854
 id-unverified 40855
@@ -37117,7 +37117,7 @@ id 51102 50172
 id 51105 50174
 id-unverified 51107
 id 51108 87303
-id 51109 50179
+id-offset 51109 886dc0
 id 51110 50180
 id 51111 50182
 id 51112 50183
@@ -51621,7 +51621,7 @@ id 69160 67818
 id 69161 67819
 id 69162 67820
 id 69163 67821
-id 69164 67822
+id-offset 69164 c6dc70
 id 69165 67823
 id 69166 67824
 id 69167 67825
@@ -52663,7 +52663,7 @@ id 70506 69145
 id 70507 69146
 id-unverified 70508
 id 70509 69148
-id 70510 69149
+id-offset 70510 ca6080
 id 70511 69150
 id 70512 69151
 id-unverified 70513
@@ -53045,8 +53045,8 @@ id 70947 69563
 id 70948 69564
 id 70949 69565
 id 70950 69566
-id 70951 69567
-id 70952 69568
+id-offset 70951 cb87a0
+id-offset 70952 cb87d0
 id 70953 69569
 id 70954 69570
 id-unverified 70955
@@ -100193,11 +100193,11 @@ id 361069 501774
 id 361071 501775
 id 361075 501778
 id 361078 501780
-id 361087 668141
+id-offset 361087 1e75500
 id 361120 501789
 id 365650 501797
 id 365995 673036
-id 368071 501801
+id-offset 368071 1e8cac0
 id-unverified 368092
 id 368670 502028
 id 368873 502033
@@ -104929,7 +104929,7 @@ id 389584 512519
 id 389588 512522
 id 389591 512524
 id 389594 512526
-id 389600 512531
+id-offset 389600 1ecfc00
 id 389603 512533
 id 389796 512551
 id-unverified 390206
@@ -105455,7 +105455,7 @@ id 403330 516851
 id 403340 516860
 id 403350 516871
 id-unverified 403352
-id 403437 516935
+id-offset 403437 2feb76b
 id-unverified 403439
 id-unverified 403440
 id-unverified 403441
@@ -105485,7 +105485,7 @@ id 403563 517055
 id 403567 517059
 id-unverified 403569
 id-unverified 403580
-id 403592 517068
+id-offset 403592 2febdd0
 id 403593 517069
 id-unverified 403596
 id-unverified 403608
@@ -105513,7 +105513,7 @@ id 404241 517714
 id-unverified 404421
 id 404422 517906
 id-unverified 404424
-id 404442 517926
+id-offset 404442 3000b80
 id-unverified 404469
 id 404489 517964
 id 404513 517990
@@ -106017,7 +106017,7 @@ id-unverified 411349
 id 411359 524744
 id-unverified 411384
 id-unverified 411386
-id 411391 524771
+id-offset 411391 317e7f8
 id 411393 524907
 id 411451 524970
 id 411476 524995
@@ -107719,7 +107719,7 @@ member-unverified Actor.field_130
 member-unverified Actor.field_170
 member-unverified Actor.field_190
 member-unverified Actor.field_1F0
-member-unverified Actor.field_268
+member Actor.field_268 260
 member-unverified Actor.field_280
 member-unverified Actor.field_288
 member-unverified Actor.field_90
@@ -130660,7 +130660,7 @@ member-unverified BeamProjectile.source_BeamProjectileImpactEvent
 member-unverified BedEnterHandler.__vftable
 member-unverified BedFurnitureExitHandler.__vftable
 member-unverified BipedAnim.bufferedObjects
-member-unverified BipedAnim.objects
+member BipedAnim.objects 10
 member-unverified BipedAnim.ownerHandle
 member-unverified BipedAnim.refCount
 member-unverified BipedAnim.root
@@ -144782,9 +144782,9 @@ member-unverified NiPlane.constant
 member-unverified NiPlane.normal
 member-unverified NiPoint2.x
 member-unverified NiPoint2.y
-member-unverified NiPoint3.x
-member-unverified NiPoint3.y
-member-unverified NiPoint3.z
+member NiPoint3.x 0
+member NiPoint3.y 4
+member NiPoint3.z 8
 member-unverified NiPoint3InterpController.__vftable
 member-unverified NiPoint3InterpController.field_10
 member-unverified NiPoint3InterpController.field_14
@@ -145704,9 +145704,9 @@ member-unverified ParalysisEffect.magnitude
 member-unverified ParalysisEffect.spell
 member-unverified ParalysisEffect.target
 member-unverified ParalysisEffect.uniqueID
-member-unverified ParamInfo.name
-member-unverified ParamInfo.optional
-member-unverified ParamInfo.typeCode
+member ParamInfo.name 0
+member ParamInfo.optional c
+member ParamInfo.typeCode 8
 member-unverified PathFollowerStateFollowPathToParameter.__vftable
 member-unverified PathFollowerStateFollowPathToParameter.field_10
 member-unverified PathFollowerStateFollowPathToParameter.field_18
@@ -146697,7 +146697,7 @@ member-unverified Precipitation.field_88
 member-unverified PreloadResponsesInitializationPolicy<BSTSmartPointer<BSResponse<BSFixedStringCI,Actor,BSFixedStringCI,DoNothingUnhandledPolicy>,BSTSmartPointerIntrusiveRefCount>,BSFixedStringCI>.__vftable
 member-unverified ProcessCallbackAdapter.__vftable
 member-unverified ProcessListMovementInterface.__vftable
-member-unverified ProcessLists.highActorHandles
+member ProcessLists.highActorHandles 30
 member-unverified ProcessLists.lowActorHandles
 member-unverified ProcessLists.middleHighActorHandles
 member-unverified ProcessLists.middleLowActorHandles
@@ -147614,7 +147614,7 @@ member-unverified SeenData.field_20
 member-unverified SeenData.field_8
 member-unverified Setting.__vftable
 member-unverified Setting.name
-member-unverified Setting.value
+member Setting.value 8
 member-unverified SettingCollection<Setting>.__vftable
 member-unverified SettingCollectionList<Setting>.__vftable
 member-unverified SettingCollectionMap<Setting>.__vftable
@@ -181912,7 +181912,7 @@ size-unverified BeamProjectile
 size-unverified BedEnterHandler
 size-unverified BedFurnitureExitHandler
 size-unverified BipedAnim
-size-unverified BipedObject
+size BipedObject 78
 size-unverified BleedoutCameraState
 size-unverified BoneNodeEntry
 size-unverified BookMenu
@@ -182982,7 +182982,7 @@ size-unverified FinishActiveEffectVisitor
 size-unverified FirstPersonRenderContext
 size-unverified FirstPersonState
 size-unverified FlameProjectile
-size-unverified FlatBone
+size FlatBone 80
 size-unverified FleePackage
 size-unverified FlightActionEndHandler
 size-unverified FlightActionEntryEndHandler
@@ -183712,10 +183712,10 @@ size-unverified NiSequenceStreamHelper
 size-unverified NiShadeProperty
 size-unverified NiSingleInterpController
 size-unverified NiSkinData
-size-unverified NiSkinData::BoneData
+size NiSkinData::BoneData 70
 size-unverified NiSkinInstance
 size-unverified NiSkinPartition
-size-unverified NiSkinPartition::Partition
+size NiSkinPartition::Partition 50
 size-unverified NiSourceTexture
 size-unverified NiSphereBV
 size-unverified NiSphereTriIntersector
@@ -183904,7 +183904,7 @@ size-unverified PackageList::IPackageVisitor
 size-unverified PackageLocation
 size-unverified PairedStopHandler
 size-unverified ParalysisEffect
-size-unverified ParamInfo
+size ParamInfo 10
 size-unverified PathFollowerStateFollowPathToParameter
 size-unverified PathFollowerStateKeepLastDirection
 size-unverified PathFollowerStatePlayIdle
@@ -184040,7 +184040,7 @@ size-unverified ScreenshotHandler
 size-unverified Script
 size-unverified ScriptEffect
 size-unverified ScriptLineBuffer
-size-unverified ScriptParamTypeInfo
+size ScriptParamTypeInfo 8
 size-unverified ScriptRunContext
 size-unverified ScriptedRefEffect
 size-unverified ScrollItem
@@ -184470,7 +184470,7 @@ size-unverified UnitTest_BSStreamParserData
 size-unverified UnitTest_BSStreamParserStream
 size-unverified UseWeaponActorPackageData
 size-unverified UserEventEnabledEvent
-size-unverified UserEventMapping
+size UserEventMapping 18
 size-unverified UserEventNames
 size-unverified VATS::ICommandListVisitor
 size-unverified VATSCameraState
@@ -211640,29 +211640,29 @@ slot-unverified BSScript::LinkerProcessor[0].0
 slot-unverified BSScript::LinkerProcessor[0].1
 slot-unverified BSScript::LinkerProcessor[0].2
 slot-unverified BSScript::LinkerProcessor[0].3
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].0
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].1
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].2
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].3
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].4
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].5
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].6
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].7
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].8
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].9
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].a
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].b
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].c
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].d
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].e
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].f
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].10
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].11
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].12
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].13
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].14
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].15
-slot-unverified BSScript::NF_util::NativeFunctionBase[0].16
+slot BSScript::NF_util::NativeFunctionBase[0].0 0
+slot BSScript::NF_util::NativeFunctionBase[0].1 1
+slot BSScript::NF_util::NativeFunctionBase[0].2 2
+slot BSScript::NF_util::NativeFunctionBase[0].3 3
+slot BSScript::NF_util::NativeFunctionBase[0].4 4
+slot BSScript::NF_util::NativeFunctionBase[0].5 5
+slot BSScript::NF_util::NativeFunctionBase[0].6 6
+slot BSScript::NF_util::NativeFunctionBase[0].7 7
+slot BSScript::NF_util::NativeFunctionBase[0].8 8
+slot BSScript::NF_util::NativeFunctionBase[0].9 9
+slot BSScript::NF_util::NativeFunctionBase[0].a a
+slot BSScript::NF_util::NativeFunctionBase[0].b b
+slot BSScript::NF_util::NativeFunctionBase[0].c c
+slot BSScript::NF_util::NativeFunctionBase[0].d d
+slot BSScript::NF_util::NativeFunctionBase[0].e e
+slot BSScript::NF_util::NativeFunctionBase[0].f f
+slot BSScript::NF_util::NativeFunctionBase[0].10 10
+slot BSScript::NF_util::NativeFunctionBase[0].11 11
+slot BSScript::NF_util::NativeFunctionBase[0].12 12
+slot BSScript::NF_util::NativeFunctionBase[0].13 13
+slot BSScript::NF_util::NativeFunctionBase[0].14 14
+slot BSScript::NF_util::NativeFunctionBase[0].15 15
+slot BSScript::NF_util::NativeFunctionBase[0].16 16
 slot-unverified BSScript::NativeFunction0<ActiveEffect,Actor*___ptr64>[0].0
 slot-unverified BSScript::NativeFunction0<ActiveEffect,Actor*___ptr64>[0].1
 slot-unverified BSScript::NativeFunction0<ActiveEffect,Actor*___ptr64>[0].2
@@ -222299,8 +222299,8 @@ slot-unverified BSTEventSink<LocksPicked::Event>[0].0
 slot-unverified BSTEventSink<LocksPicked::Event>[0].1
 slot-unverified BSTEventSink<MenuModeChangeEvent>[0].0
 slot-unverified BSTEventSink<MenuModeChangeEvent>[0].1
-slot-unverified BSTEventSink<MenuOpenCloseEvent>[0].0
-slot-unverified BSTEventSink<MenuOpenCloseEvent>[0].1
+slot BSTEventSink<MenuOpenCloseEvent>[0].0 0
+slot BSTEventSink<MenuOpenCloseEvent>[0].1 1
 slot-unverified BSTEventSink<MurderCrime::Event>[0].0
 slot-unverified BSTEventSink<MurderCrime::Event>[0].1
 slot-unverified BSTEventSink<ObjectiveState::Event>[0].0
@@ -298903,7 +298903,9 @@ site-unverified 77255 75
 site-unverified 82082 ab5
 enum InputContext.Favor 10
 enum-missing InputContext.Marketplace
-enum InputContext.count 11
-enum InputContext.none 12
-enum InputDevice.None 5
+enum InputContext.count 15
+enum InputContext.none 16
+enum-missing InputDevice.None
 enum UIMessageType.none d
+enum-missing InputDevice.MotionGestureEvent
+enum-missing InputDevice.KinectEvent
