@@ -259,7 +259,11 @@ impl Running {
     /// the file does not hold it.
     #[must_use]
     pub fn offset(&self, ae_id: u64) -> Option<u64> {
-        self.db.offset(match self.profile.id(u32::try_from(ae_id).ok()?) {
+        let ae_id32 = u32::try_from(ae_id).ok()?;
+        if let Some(fixed) = self.profile.fixed_offset(ae_id32) {
+            return Some(u64::from(fixed));
+        }
+        self.db.offset(match self.profile.id(ae_id32) {
             Row::Same => ae_id,
             Row::Here(id) => u64::from(id),
             Row::Missing | Row::Unverified => return None,
@@ -276,6 +280,9 @@ impl Running {
     /// which an `id-address` row also serves; `None` otherwise as for [`Self::offset`].
     #[must_use]
     pub fn location(&self, ae_id: u64) -> Option<usize> {
+        if let Some(fixed) = self.profile.fixed_offset(u32::try_from(ae_id).ok()?) {
+            return Some(self.base + usize::try_from(fixed).ok()?);
+        }
         let id = match self.profile.address_id(u32::try_from(ae_id).ok()?) {
             Row::Same => ae_id,
             Row::Here(id) => u64::from(id),

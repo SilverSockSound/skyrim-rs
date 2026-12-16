@@ -1,0 +1,5 @@
+# Skyrim VR 1.4.15 rows checked against SkyrimVR.exe, read by scripts/vr_profile.py.
+#
+# Each row is a profile row and replaces what the script would write for its key: the SE id row, or
+# "<kind>-unverified" for a ledger member, size, slot or base. Say on each row how it was checked.
+# id-offset <ae id> <hex offset> places an id that version-1-4-15-0.csv does not hold.
