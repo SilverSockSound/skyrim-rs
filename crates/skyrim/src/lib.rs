@@ -110,6 +110,16 @@ pub fn init(_: &skse::Interface) -> Result<(), Error> {
     Ok(())
 }
 
+/// For an offline test after `versionlib::emulate`: opens the emulated game as [`init`] does, with
+/// no script extender interface and no manifest check.
+#[doc(hidden)]
+pub fn init_emulated() -> Result<(), Error> {
+    if RELOC.get().is_none() {
+        let _ = RELOC.set(hook::Reloc::open()?);
+    }
+    Ok(())
+}
+
 /// This DLL's path and bytes.
 fn own_file() -> Result<(std::path::PathBuf, Vec<u8>), Error> {
     sre::declare_manifest!();

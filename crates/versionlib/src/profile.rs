@@ -297,6 +297,12 @@ fn load(runtime: u32, plugins: &Path) -> Result<Profile, String> {
 
 static CURRENT: OnceLock<Result<Profile, String>> = OnceLock::new();
 
+/// For an offline test: makes `profile` the one [`current`] answers, as `crate::emulate` does.
+pub(crate) fn emulate(profile: Profile) -> Result<&'static Profile, String> {
+    CURRENT.set(Ok(profile)).map_err(|_| "a profile is already current".to_owned())?;
+    current().map_err(str::to_owned)
+}
+
 /// For a unit test, whose process is no game and has no profile: every lookup answers as on 1.7.104.
 #[doc(hidden)]
 pub fn assume_canonical() {
@@ -478,6 +484,7 @@ mod tests {
 
     #[test]
     fn id_offset_rows_place_ids_the_file_lacks() {
+        use crate::manifest::{Record, lacking};
         let vr = "skyrim-rs-profile 1\nruntime 1.4.15\naddress-library version-1-4-15-0.csv\ndatabase se\n";
         let p = with(vr, "id 12331 12203\nid-offset 69164 c28a40\n").unwrap();
         assert_eq!(p.fixed_offset(69164), Some(0x00C2_8A40));
@@ -485,7 +492,6 @@ mod tests {
         assert_eq!(p.id(12331), Row::Here(12203));
         assert!(with(vr, "id-offset 69164 c28a40\nid-offset 69164 1\n").is_err(), "a repeated id-offset row");
         assert!(with(vr, "id-offset 69164 zz\n").is_err());
-        use crate::manifest::{Record, lacking};
         let records = [Record::Id(69164), Record::AddressId(69164), Record::Id(70000)];
         let lacks: Vec<_> = lacking(&records, &p).into_iter().map(|(r, _)| r.clone()).collect();
         assert_eq!(lacks, [Record::Id(70000)], "only the id with neither row lacks");

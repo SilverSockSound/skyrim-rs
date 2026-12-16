@@ -193,10 +193,42 @@ impl VersionDb {
     }
 }
 
-/// Base address of the executable that started this process.
+/// Base address of the executable that started this process, or of the game image an offline
+/// test mapped (see [`emulate`]).
 #[must_use]
 pub fn module_base() -> usize {
+    if let Some(emulated) = EMULATED.get() {
+        return emulated.base;
+    }
     unsafe { GetModuleHandleW(core::ptr::null()) as usize }
+}
+
+/// The game executable's file: this process's, or the one an offline test emulates.
+pub fn executable() -> io::Result<PathBuf> {
+    EMULATED.get().map_or_else(std::env::current_exe, |emulated| Ok(emulated.executable.clone()))
+}
+
+/// The game an offline test stands in for: where it mapped the image and the executable file.
+struct Emulated {
+    base: usize,
+    executable: PathBuf,
+}
+
+static EMULATED: OnceLock<Emulated> = OnceLock::new();
+
+/// For an offline test, never in a game: from here on this process answers as the game whose image
+/// the test mapped at `base` (laid out by rva, as the loader maps it), with `executable` as its file,
+/// the profile file `profile` and the Address Library file `library`. Fails once anything has
+/// opened the running game, and on a second call.
+#[doc(hidden)]
+pub fn emulate(base: usize, executable: &Path, profile: &Path, library: &Path) -> Result<&'static Running, Error> {
+    let leak = |e: String| Error::Profile(Box::leak(format!("{}: {e}", profile.display()).into_boxed_str()));
+    let text = std::fs::read_to_string(profile)?;
+    let profile = profile::emulate(profile::parse(&text).map_err(leak)?).map_err(leak)?;
+    EMULATED.set(Emulated { base, executable: executable.to_owned() }).map_err(|_| Error::Profile("a game is already emulated"))?;
+    let db = VersionDb::open(library)?;
+    RUNNING.set(Running { db, base, path: library.to_owned(), profile }).map_err(|_| Error::Profile("the running game was opened before the emulation"))?;
+    Ok(RUNNING.get().expect("set above"))
 }
 
 /// The file of the module whose image holds `address`.
