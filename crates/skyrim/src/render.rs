@@ -95,7 +95,10 @@ pub unsafe fn hook_render_world(detour: RenderWorldFn) -> Result<hook::Hook<Rend
 
 /// Creates, disabled, a detour on `PresentFrame` (id 77246): the swap chain present, called by the
 /// frame, the Bink movie loop and the loading screen thread; `g_RenderFrameCounter` is incremented
-/// inside it, so the detour runs on more than one thread.
+/// inside it, so the detour runs on more than one thread. On Skyrim VR it takes two arguments
+/// (`rcx` a renderer object, `dl` a flag that skips two of its calls around the present) that this
+/// type does not name: a detour that runs code before calling the original must pass them on
+/// through a two-argument type of its own, as the overlay does.
 ///
 /// # Safety
 /// Same as [`hook::Hook::create`].
