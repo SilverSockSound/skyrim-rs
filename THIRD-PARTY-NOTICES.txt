@@ -1,7 +1,7 @@
 THIRD-PARTY NOTICES
 
 Skyrim Runtime Extender's DLLs (skyrim_runtime_extender.dll, !!!skyrim-runtime-extender-timing.dll and
-optional-standalone\dinput8.dll) contain the open-source components listed below. Skyrim Runtime Extender itself
+the standalone package's dinput8.dll) contain the open-source components listed below. Skyrim Runtime Extender itself
 is licensed under LICENSE.txt. Each component is listed with its license expression; one offered under a choice
 of licenses is used under the license whose text below names it.
 

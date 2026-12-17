@@ -26,7 +26,7 @@ Skyrim Runtime Extender is a plugin loader for Skyrim Special Edition. `skyrim_r
 3. Start the game through `skse64_loader.exe` and load a save or start a new game.
 4. Check `Documents\My Games\Skyrim Special Edition\SKSE\skyrim-runtime-extender.log`. It should say which loader hosts it (`hosted by the script extender, ...`), that the crash handler is installed (`crash handler installed, ...`), which font and cursor the menu uses (`overlay font: Futura CondensedLight from ...`, `overlay cursor: the game's, from ...cursormenu.swf`) and one `loaded <file>: <plugin>` line per plugin.
 
-Ignore `optional-standalone` unless you have a game without SKSE; its own README explains it.
+The standalone loader (`dinput8.dll`, for a game without SKSE) is a separate download, `skyrim-runtime-extender-standalone-<version>.zip`, with its own README. Install it by hand, not with a mod manager. If you are upgrading from a version that had an `optional-standalone` folder, remove that folder from the mod.
 
 Upgrading from a build named `skyrim_rs.dll`: remove that DLL, or this loader refuses to start. On the first start, settings and other files from `Data\SKSE\Plugins\skyrim-rs\` are copied to the new folder, keybinds included; plugin DLLs are not, so reinstall your plugins.
 

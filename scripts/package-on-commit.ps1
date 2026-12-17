@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
 # distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
 # This Source Code Form is "Incompatible With Secondary Licenses", as defined by the Mozilla Public License, v. 2.0.
-# Runs package.ps1 for the git hooks, one run at a time and again if HEAD moved during the build, publishes each clean package to the website and releases it on GitHub, where the Nexus Mods workflow picks it up.
+# Runs package.ps1 for the git hooks, one run at a time and again if HEAD moved during the build, publishes each clean package to the website and releases it on GitHub with the standalone package attached, where the Nexus Mods workflow picks it up.
 $Root = Split-Path $PSScriptRoot -Parent
 $running = New-Object Threading.Mutex($false, "Local\package-$($Root -replace '[\\:]', '_')")
 try { if (-not $running.WaitOne(0)) { exit } } catch [Threading.AbandonedMutexException] {}
@@ -12,5 +12,7 @@ do {
     cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File `"$PSScriptRoot\package.ps1`" > `"$Root\dist\package.log`" 2>&1"
     if ((Get-Content "$Root\dist\package.log" -Tail 1) -match '^.*\\skyrim-runtime-extender-(\d+\.\d+\.\d+)\.zip$') {
         cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File `"$Root\..\Website\scripts\Publish-Download.ps1`" -Project runtime-extender -Version $($Matches[1]) -Archive `"$($Matches[0])`" -NotesFromRepo `"$Root`" -Announce -ReleaseCommit $head >> `"$Root\dist\package.log`" 2>&1"
+        $repo = (git -C $Root remote get-url origin) -replace '^https://github\.com/|\.git$'
+        gh release upload "v$($Matches[1])" "$Root\dist\skyrim-runtime-extender-standalone-$($Matches[1]).zip" --repo $repo >> "$Root\dist\package.log" 2>&1
     }
 } while ((git -C $Root rev-parse HEAD) -ne $head)
