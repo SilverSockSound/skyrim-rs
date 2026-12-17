@@ -106013,7 +106013,7 @@ id-unverified 411341
 id-unverified 411342
 id 411347 524728
 id 411348 524729
-id-unverified 411349
+id 411349 524730
 id 411359 524744
 id-unverified 411384
 id-unverified 411386
@@ -112865,8 +112865,8 @@ member-unverified BSFile.field_8
 member-unverified BSFixedString.data
 member-unverified BSFlatQuadConstructor.__vftable
 member-unverified BSFlattenedBoneTree.__vftable
-member-unverified BSFlattenedBoneTree.boneCount
-member-unverified BSFlattenedBoneTree.bones
+member BSFlattenedBoneTree.boneCount 150
+member BSFlattenedBoneTree.bones 158
 member-unverified BSFlattenedBoneTree.children
 member-unverified BSFlattenedBoneTree.collisionObject
 member-unverified BSFlattenedBoneTree.controllers
@@ -113026,7 +113026,7 @@ member-unverified BSGeometry.parentIndex
 member-unverified BSGeometry.previousWorld
 member-unverified BSGeometry.previousWorldFrame
 member-unverified BSGeometry.refCount
-member-unverified BSGeometry.shaderProperty
+member BSGeometry.shaderProperty 168
 member-unverified BSGeometry.skinInstance
 member-unverified BSGeometry.type
 member-unverified BSGeometry.unknown108
@@ -127835,7 +127835,7 @@ member-unverified BSShadowDirectionalLight.focusShadowsActive
 member-unverified BSShadowDirectionalLight.frameIndex
 member-unverified BSShadowDirectionalLight.geometryListCullers
 member-unverified BSShadowDirectionalLight.light
-member-unverified BSShadowDirectionalLight.lightCamera
+member BSShadowDirectionalLight.lightCamera 5d8
 member-unverified BSShadowDirectionalLight.lightDirection
 member-unverified BSShadowDirectionalLight.portalGraph
 member-unverified BSShadowDirectionalLight.portalStrictCull
@@ -130798,10 +130798,10 @@ member-unverified ButtonEvent.__vftable
 member-unverified ButtonEvent.field_10
 member-unverified ButtonEvent.field_8
 member-unverified ButtonEvent.field_C
-member-unverified ButtonEvent.heldDownSecs
+member ButtonEvent.heldDownSecs 34
 member-unverified ButtonEvent.idCode
 member-unverified ButtonEvent.userEvent
-member-unverified ButtonEvent.value
+member ButtonEvent.value 30
 member-unverified ByteArrayImplementation.__vftable
 member-unverified CCallResult<BSWin32SystemUtility,EncryptedAppTicketResponse_t>.__vftable
 member-unverified CCallback<BSWin32SystemUtility,FloatingGamepadTextInputDismissed_t,0>.__vftable
@@ -142391,7 +142391,7 @@ member-unverified NiAVObject.extraData
 member-unverified NiAVObject.extraDataCapacity
 member-unverified NiAVObject.extraDataCount
 member-unverified NiAVObject.fadeAmount
-member-unverified NiAVObject.flags
+member NiAVObject.flags 10c
 member-unverified NiAVObject.flags2
 member-unverified NiAVObject.local
 member-unverified NiAVObject.name
@@ -143604,7 +143604,7 @@ member-unverified NiMultiTargetTransformController.field_38
 member-unverified NiMultiTargetTransformController.field_40
 member-unverified NiMultiTargetTransformController.refCount
 member-unverified NiNode.__vftable
-member-unverified NiNode.children
+member NiNode.children 138
 member-unverified NiNode.collisionObject
 member-unverified NiNode.controllers
 member-unverified NiNode.extraData
@@ -144815,11 +144815,11 @@ member-unverified NiPointLight.ambient
 member-unverified NiPointLight.collisionObject
 member-unverified NiPointLight.constantAttenuation
 member-unverified NiPointLight.controllers
-member-unverified NiPointLight.diffuse
+member NiPointLight.diffuse 144
 member-unverified NiPointLight.extraData
 member-unverified NiPointLight.extraDataCapacity
 member-unverified NiPointLight.extraDataCount
-member-unverified NiPointLight.fade
+member NiPointLight.fade 15c
 member-unverified NiPointLight.fadeAmount
 member-unverified NiPointLight.field_138
 member-unverified NiPointLight.flags
@@ -144832,7 +144832,7 @@ member-unverified NiPointLight.parentIndex
 member-unverified NiPointLight.previousWorld
 member-unverified NiPointLight.previousWorldFrame
 member-unverified NiPointLight.quadraticAttenuation
-member-unverified NiPointLight.radius
+member NiPointLight.radius 150
 member-unverified NiPointLight.refCount
 member-unverified NiPointLight.unknown108
 member-unverified NiPointLight.unknownF8
@@ -146325,7 +146325,7 @@ member-unverified PlayerCamera.stateStack
 member-unverified PlayerCamera.stateStackCount
 member-unverified PlayerCamera.targetHandle
 member-unverified PlayerCamera.translationInput
-member-unverified PlayerCamera.worldFOV
+member PlayerCamera.worldFOV 158
 member-unverified PlayerCamera.yaw
 member-unverified PlayerCamera.zoomInput
 member-unverified PlayerCameraTransitionState.__vftable
@@ -147696,7 +147696,7 @@ member-unverified ShadowSceneNode.fogProperty
 member-unverified ShadowSceneNode.frameShadowLights
 member-unverified ShadowSceneNode.geometryQueueLock
 member-unverified ShadowSceneNode.lightQueueLock
-member-unverified ShadowSceneNode.lights
+member ShadowSceneNode.lights 158
 member-unverified ShadowSceneNode.local
 member-unverified ShadowSceneNode.name
 member-unverified ShadowSceneNode.parent
@@ -147713,7 +147713,7 @@ member-unverified ShadowSceneNode.previousWorldFrame
 member-unverified ShadowSceneNode.queuesProcessed
 member-unverified ShadowSceneNode.refCount
 member-unverified ShadowSceneNode.sceneIndex
-member-unverified ShadowSceneNode.shadowLights
+member ShadowSceneNode.shadowLights 170
 member-unverified ShadowSceneNode.sunLight
 member-unverified ShadowSceneNode.sunShadowLight
 member-unverified ShadowSceneNode.unknown108
@@ -149100,10 +149100,10 @@ member-unverified TESCustomPackageData.field_38
 member-unverified TESDataHandler.activeFile
 member-unverified TESDataHandler.addonNodes
 member-unverified TESDataHandler.cells
-member-unverified TESDataHandler.compiledFiles
+member-missing TESDataHandler.compiledFiles
 member-unverified TESDataHandler.files
-member-unverified TESDataHandler.formArrays
-member-unverified TESDataHandler.lightFiles
+member TESDataHandler.formArrays 10
+member-missing TESDataHandler.lightFiles
 member-unverified TESDataHandler.lockNextFormID
 member-unverified TESDataHandler.nextFormID
 member-unverified TESDataHandler.regionDataManager
@@ -151084,8 +151084,8 @@ member-unverified TypeNode.parent
 member-unverified UIBlurManager.__vftable
 member-unverified UIBlurManager.field_18
 member-unverified UICursor.bounds
-member-unverified UICursor.speedScale
-member-unverified UICursor.speedScale2
+member UICursor.speedScale 20
+member UICursor.speedScale2 2c
 member-unverified UICursor.x
 member-unverified UICursor.y
 member-unverified UIMessage.data

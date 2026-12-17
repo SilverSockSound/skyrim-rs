@@ -72,3 +72,29 @@ enum InputContext.none 16
 enum-missing InputDevice.MotionGestureEvent # VR numbers its devices 0..9 (3-8 VR controllers, 9 virtual keyboard); SE/AE values 3, 5/7, 8 would name controllers
 enum-missing InputDevice.None
 enum-missing InputDevice.KinectEvent
+
+# Members SE and AE agree on, which SRE read as plain struct fields and now reads through the profile
+# because Skyrim VR moves them (found by compiling SRE with every generated field deprecated).
+member NiAVObject.flags 10c                 # VR code does 755 bit operations on +0x10C, none on +0xF4
+member NiNode.children 138                  # the child count (+0x12 into the array) is read at +0x14A 441 times, never at +0x122
+member BSFlattenedBoneTree.boneCount 150    # +0x28 with NiAVObject (checked for SBP earlier)
+member BSFlattenedBoneTree.bones 158
+member BSGeometry.shaderProperty 168        # CommonLibSSE-NG: geometry runtime data at +0x160 in VR (+0x120 SE), after VR's model bound box
+member NiPointLight.diffuse 144             # CommonLibSSE-NG: NiLight data at +0x138 in VR (+0x110 SE), the NiAVObject shift
+member NiPointLight.radius 150
+member NiPointLight.fade 15c
+member ShadowSceneNode.lights 158           # CommonLibSSE-NG: runtime data at +0x150 in VR (+0x128 SE), the NiNode shift
+member ShadowSceneNode.shadowLights 170
+member BSShadowDirectionalLight.lightCamera 5d8  # CommonLibSSE-NG: runtime data at +0x5C0 in VR (+0x560 SE)
+member PlayerCamera.worldFOV 158            # code through the camera singleton reads floats at +0x158/+0x15C, never +0x13C/+0x140
+member ButtonEvent.value 30                 # VR ButtonEvent::IsPressed 0xc514e0 tests +0x30 and +0x34 (a VRWandEvent field comes first)
+member ButtonEvent.heldDownSecs 34
+member UICursor.speedScale 20               # VR 0xf33a70 multiplies +0x2C by +0x20 by fMouseCursorSpeed (SE +0x28, +0x1C)
+member UICursor.speedScale2 2c
+member TESDataHandler.formArrays 10         # CommonLibSSE-NG: formArrays at +0x10 on every runtime
+id 411349 524730                            # g_CurrentRenderWindow: VR PresentFrame presents [0x317e7a0]+0x18 (swap chain) through vtable +0x40 (Present)
+member-missing TESDataHandler.compiledFiles # VR keeps a u32 count at +0xD70 and 0xFF TESFile pointers at +0xD78; skyrim::forms reads those (or SkyrimVRESL's collection) on VR
+member-missing TESDataHandler.lightFiles
+# Left unverified, so a DLL that uses them is refused on VR instead of misreading: VR's
+# PlayerCamera.cameraStates holds more states and VR numbers them differently (TESCameraState.id 9 is
+# the VR state, third person is 10); VR's ShadowMapData is 0x108 bytes; FirstPersonRenderContext is unchecked.
